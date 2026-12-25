@@ -18,9 +18,8 @@
 class Developer:
     def __init__(self):
         self.name = "Maheen"
-        self.role = "ML/AI Enthusiast & Full Stack Developer"
-        self.languages = ["Python", "JavaScript", "C++"]
-        self.current_focus = "Exploring ML Algorithms & Supervised Learning"
+        self.role = "AI Engineer"
+        self.current_focus = "Agentic AI"
         self.fun_fact = "Coffee is my debugging rubber duck ☕"
     
     def say_hi(self):
